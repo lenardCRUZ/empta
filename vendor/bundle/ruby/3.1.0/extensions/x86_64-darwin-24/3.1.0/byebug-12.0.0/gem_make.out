@@ -1,0 +1,20 @@
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/byebug-12.0.0/ext/byebug
+/Users/jan.cruz/.rvm/rubies/ruby-3.1.4/bin/ruby -I /Users/jan.cruz/.rvm/rubies/ruby-3.1.4/lib/ruby/3.1.0 extconf.rb
+creating Makefile
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/byebug-12.0.0/ext/byebug
+make DESTDIR\= sitearchdir\=./.gem.20260128-72374-ckcbww sitelibdir\=./.gem.20260128-72374-ckcbww clean
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/byebug-12.0.0/ext/byebug
+make DESTDIR\= sitearchdir\=./.gem.20260128-72374-ckcbww sitelibdir\=./.gem.20260128-72374-ckcbww
+compiling breakpoint.c
+compiling byebug.c
+compiling context.c
+compiling locker.c
+compiling threads.c
+linking shared-object byebug/byebug.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.1'
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/byebug-12.0.0/ext/byebug
+make DESTDIR\= sitearchdir\=./.gem.20260128-72374-ckcbww sitelibdir\=./.gem.20260128-72374-ckcbww install
+/usr/local/opt/coreutils/bin/ginstall -c -m 0755 byebug.bundle ./.gem.20260128-72374-ckcbww/byebug

@@ -1,0 +1,16 @@
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/racc-1.8.1/ext/racc/cparse
+/Users/jan.cruz/.rvm/rubies/ruby-3.1.4/bin/ruby -I /Users/jan.cruz/.rvm/rubies/ruby-3.1.4/lib/ruby/3.1.0 extconf.rb
+creating Makefile
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260128-72374-lmln3b sitelibdir\=./.gem.20260128-72374-lmln3b clean
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260128-72374-lmln3b sitelibdir\=./.gem.20260128-72374-lmln3b
+compiling cparse.c
+linking shared-object racc/cparse.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.1'
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260128-72374-lmln3b sitelibdir\=./.gem.20260128-72374-lmln3b install
+/usr/local/opt/coreutils/bin/ginstall -c -m 0755 cparse.bundle ./.gem.20260128-72374-lmln3b/racc

@@ -1,0 +1,16 @@
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/cgi-0.5.1/ext/cgi/escape
+/Users/jan.cruz/.rvm/rubies/ruby-3.1.4/bin/ruby -I /Users/jan.cruz/.rvm/rubies/ruby-3.1.4/lib/ruby/3.1.0 extconf.rb
+creating Makefile
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260128-77275-p2r28d sitelibdir\=./.gem.20260128-77275-p2r28d clean
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260128-77275-p2r28d sitelibdir\=./.gem.20260128-77275-p2r28d
+compiling escape.c
+linking shared-object cgi/escape.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.1'
+
+current directory: /Users/jan.cruz/Desktop/challenge/vendor/bundle/ruby/3.1.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260128-77275-p2r28d sitelibdir\=./.gem.20260128-77275-p2r28d install
+/usr/local/opt/coreutils/bin/ginstall -c -m 0755 escape.bundle ./.gem.20260128-77275-p2r28d/cgi
